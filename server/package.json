@@ -4,7 +4,7 @@
   "main": "app.js",
    "scripts": {
   "start": "node app.js",
-  "test": "echo\"✅ 流水线测试通过\" && exit 0"
+  "test": "echo\"✅ 测试通过\" && exit 0"
 },
   "keywords": [],
   "author": "",
